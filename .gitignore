@@ -1,0 +1,12 @@
+.terraform/
+*.tfstate*
+*.plan
+safe.json
+unsafe.json
+unencrypted.json
+malformed.json
+variation.json
+*.tfvars
+.env
+__pycache__/
+.DS_Store
