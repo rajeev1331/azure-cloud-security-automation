@@ -47,13 +47,19 @@ bash run-tests.sh
 
 ## Test Results
 
-| Scenario | Expected | Actual |
-|---|---|---|
-| Secure configuration | PASS | [result] |
-| Public access enabled | FAIL | [result] |
-| Encryption disabled | FAIL | [result] |
-| Missing plan | FAIL | [result] |
-| Malformed JSON | FAIL | [result] |
+Verified on 30 November 2026 from commit 752ebaa.
+
+| Scenario | Expected | Actual | Exit Code |
+|---|---|---|---|
+| Secure configuration | PASS | PASS | 0 |
+| Public access enabled | FAIL | FAIL | 1 |
+| Encryption disabled | FAIL | FAIL | 1 |
+| Missing plan | FAIL | FAIL | 1 |
+| Malformed JSON | FAIL | FAIL | 1 |
+
+All five automated security tests passed.
+Overall test script exit code: 0.
+
 
 ## Control Mapping
 
@@ -80,8 +86,16 @@ not establish regulatory compliance.
 
 ## Lessons Learned
 
-[Explain your independent understanding.]
+- Terraform plan previews infrastructure changes without deploying them.
+- Python checks security configurations before deployment.
+- Missing or invalid input must be rejected.
+- Automated tests help detect insecure configurations.
+- Security reports provide reproducible audit evidence.
 
 ## Status
 
-[Enter actual completion and assessment status.]
+- Local implementation completed.
+- Fresh GitHub clone verified on 30 November 2026.
+- All five security tests passed.
+- No Azure resources deployed.
+- Independent skill assessment pending.
