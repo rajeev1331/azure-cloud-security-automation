@@ -70,6 +70,26 @@ Overall test script exit code: 0.
 | Automated testing | Preventive security |
 | Test report | Change evidence |
 
+
+## Automated Pull Request Security Checks
+
+Implemented: 1 December 2026
+
+- Automatic security testing on pull requests targeting main.
+- Manual workflow execution remains available.
+- Read-only repository permissions.
+- Five automated security tests passed locally and in CI.
+
+Pull Request:
+https://github.com/rajeev1331/azure-cloud-security-automation/pull/1
+
+### Limitations
+
+Mandatory merge protection is not configured.
+The project uses simulated infrastructure.
+No actual Azure resources are deployed.
+
+
 ## Evidence
 
 See the evidence directory for actual
